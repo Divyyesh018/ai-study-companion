@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Learn More • AI Study Companion</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --accent1:#7c3aed;
+  --accent2:#a78bfa;
+  --muted:#6b6b6b;
+}
+
+html,body{
+  height:100%;margin:0;
+  font-family:"Poppins";
+  background:linear-gradient(180deg,#ffffff,#faf8ff 60%);
+  color:#111;
+  display:flex;flex-direction:column;
+}
+
+.page{flex:1;display:flex;flex-direction:column;}
+
+/* Header */
+header{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:22px 34px;
+}
+.logo{display:flex;align-items:center;gap:14px;text-decoration:none;}
+.logo .mark{
+  width:54px;height:54px;border-radius:12px;
+  background:conic-gradient(from 180deg,#7c3aed,#6d28d9,#b794f4 60%);
+  display:flex;align-items:center;justify-content:center;
+  color:white;font-weight:800;font-size:20px;
+}
+.logo .text .title{font-weight:800;font-size:18px;color:#2b1550;}
+.logo .text .sub{font-size:12px;font-weight:300;color:var(--muted);margin-top:2px;}
+
+nav{display:flex;gap:18px;align-items:center;}
+nav a{
+  text-decoration:none;font-size:14px;color:#4b3b6b;
+  padding:8px 12px;border-radius:10px;transition:.18s;
+}
+nav a:hover{transform:translateY(-3px);background:rgba(124,58,237,0.06);color:var(--accent1);}
+.current-page{color:var(--accent1)!important;font-weight:700;}
+
+.btn-login{
+  background:linear-gradient(90deg,var(--accent1),var(--accent2));
+  color:white;padding:10px 16px;border-radius:12px;
+  text-decoration:none;font-weight:600;
+}
+
+/* Hero */
+.hero{
+  text-align:center;padding:60px 24px 20px;
+}
+
+.headline{
+  font-size:42px;font-weight:800;text-transform:uppercase;
+  background:linear-gradient(90deg,#2b0b5a,var(--accent1),#c4b0ff);
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  line-height:1.1;
+}
+
+.subhead{
+  max-width:760px;margin:14px auto;
+  font-size:18px;color:#52456f;font-weight:400;
+}
+
+/* Info Cards */
+.container{
+  width:100%;max-width:1100px;margin:40px auto;
+  padding:0 20px;display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:28px;
+}
+
+.cell{
+  background:linear-gradient(180deg,rgba(255,255,255,0.92),rgba(245,242,255,0.75));
+  padding:28px;border-radius:18px;
+  border:1px solid rgba(124,58,237,0.08);
+  box-shadow:0 16px 48px rgba(90,55,155,0.09);
+  transition:.25s;
+}
+.cell:hover{transform:translateY(-6px);box-shadow:0 24px 60px rgba(87,59,144,0.13);}
+
+.cell-title{font-size:18px;font-weight:700;color:#3b2157;margin-bottom:8px;}
+.cell-text{font-size:14px;color:#6d5c97;line-height:1.5;}
+
+/* CTA */
+.cta{
+  text-align:center;
+  margin:40px auto;
+}
+.cta a{
+  display:inline-block;
+  background:linear-gradient(90deg,var(--accent1),var(--accent2));
+  color:white;
+  padding:12px 22px;
+  border-radius:12px;
+  font-weight:600;
+  text-decoration:none;
+  box-shadow:0 12px 30px rgba(124,58,237,0.18);
+  transition:.2s;
+}
+.cta a:hover{transform:translateY(-3px);}
+
+/* Footer */
+.bottom-strip{margin-top:34px;display:flex;flex-direction:column;align-items:center;color:#5b4b7a;font-weight:600;}
+.tagline{font-style:italic;color:#7e6ab2;margin-bottom:6px;font-size:14px;}
+
+.footer-links{display:flex;gap:18px;flex-wrap:wrap;}
+.footer-links a{text-decoration:none;color:#6b5da5;font-weight:500;}
+.footer-links a:hover{color:var(--accent1);text-decoration:underline;}
+
+footer{text-align:center;padding:14px 0;color:#746496;font-size:13px;margin-top:auto;}
+
+@media(max-width:520px){
+  .headline{font-size:30px;}
+  header{padding:12px 16px;}
+  nav{display:none;}
+}
+</style>
+</head>
+
+<body>
+<div class="page">
+
+<header>
+  <a class="logo" href="home.html">
+    <div class="mark">AI</div>
+    <div class="text">
+      <div class="title">AI STUDY</div>
+      <div class="sub">COMPANION</div>
+    </div>
+  </a>
+
+  <nav>
+    <a href="home.html">Home</a>
+    <a href="explanation.html">Explanation</a>
+    <a href="conclusion.html">Conclusion</a>
+    <a class="current-page" href="about.html">Learn More</a>
+    <a class="btn-login" href="login.html">Login</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1 class="headline">Learn More</h1>
+  <p class="subhead">Discover how your AI Study Companion elevates your learning, thinking, and growth.</p>
+</section>
+
+<section class="container">
+
+  <div class="cell">
+    <div class="cell-title">Personalized Learning</div>
+    <div class="cell-text">AI adapts to your pace, style, strengths & weaknesses — learning, made personal.</div>
+  </div>
+
+  <div class="cell">
+    <div class="cell-title">Explain Anything</div>
+    <div class="cell-text">Ask doubts, upload notes, explore concepts — perfect clarity, always.</div>
+  </div>
+
+  <div class="cell">
+    <div class="cell-title">Practice Better</div>
+    <div class="cell-text">Flashcards, quizzes, and revision modes improve retention & confidence.</div>
+  </div>
+
+  <div class="cell">
+    <div class="cell-title">Stay Consistent</div>
+    <div class="cell-text">Daily goals, streaks & study guidance keep your discipline strong.</div>
+  </div>
+
+</section>
+
+<div class="cta">
+  <a href="get-started.html">Start Using AI Study Companion</a>
+</div>
+
+<div class="bottom-strip">
+  <div class="tagline">“Think Unlimited”</div>
+  <div class="footer-links">
+    <a href="home.html">Home</a>•
+    <a href="explanation.html">Explanation</a>•
+    <a href="conclusion.html">Conclusion</a>•
+    <a href="login.html">Login</a>
+  </div>
+</div>
+
+<footer>
+  © <span id="year"></span> AI Study Companion — Student-first
+</footer>
+
+</div>
+
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

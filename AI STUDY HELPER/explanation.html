@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Explanation • AI Study Companion</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --accent1:#7c3aed;
+      --accent2:#a78bfa;
+      --muted:#6b6b6b;
+    }
+
+    html,body{
+      height:100%;
+      margin:0;
+      font-family:"Poppins";
+      background:linear-gradient(180deg,#ffffff 0%,#faf8ff 60%);
+      color:#111;
+      display:flex;flex-direction:column;
+    }
+
+    .page{flex:1;display:flex;flex-direction:column;}
+
+    header{
+      display:flex;justify-content:space-between;align-items:center;
+      padding:22px 34px;
+    }
+
+    .logo{display:flex;align-items:center;gap:14px;text-decoration:none;}
+    .logo .mark{
+      width:54px;height:54px;border-radius:12px;
+      background:conic-gradient(from 180deg,#7c3aed,#6d28d9,#b794f4 60%);
+      display:flex;align-items:center;justify-content:center;
+      color:white;font-weight:800;font-size:20px;
+    }
+    .logo .text .title{font-weight:800;font-size:18px;color:#2b1550;}
+    .logo .text .sub{font-size:12px;font-weight:300;color:var(--muted);margin-top:2px;}
+
+    nav{display:flex;gap:18px;align-items:center;}
+    nav a{
+      text-decoration:none;font-size:14px;color:#4b3b6b;
+      padding:8px 12px;border-radius:10px;transition:.18s;
+    }
+    nav a:hover{transform:translateY(-3px);background:rgba(124,58,237,0.06);color:var(--accent1);}
+    .current-page{color:var(--accent1)!important;font-weight:700;}
+
+    .btn-login{
+      background:linear-gradient(90deg,var(--accent1),var(--accent2));
+      color:white;padding:10px 16px;border-radius:12px;
+      text-decoration:none;font-weight:600;
+    }
+    .btn-login:hover{transform:translateY(-3px);}
+
+    .hero{text-align:center;padding:48px 20px;}
+
+    .headline{
+      font-size:42px;font-weight:800;text-transform:uppercase;line-height:1.05;
+      background:linear-gradient(90deg,#2b0b5a,var(--accent1),#c4b0ff);
+      -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+    }
+
+    .subhead{
+      max-width:720px;margin:16px auto 0;
+      color:#52456f;font-size:18px;font-weight:400;
+    }
+
+    .container{
+      width:100%;max-width:1100px;margin:50px auto;
+      padding:0 20px;display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:30px;
+    }
+
+    .step{
+      background:linear-gradient(180deg,rgba(255,255,255,0.9),rgba(247,244,255,0.7));
+      border-radius:18px;padding:28px;
+      border:1px solid rgba(124,58,237,0.06);
+      box-shadow:0 18px 48px rgba(87,59,144,0.09);
+      transition:.25s;cursor:default;
+    }
+    .step:hover{transform:translateY(-6px);box-shadow:0 24px 60px rgba(87,59,144,0.13);}
+
+    .num{
+      width:38px;height:38px;border-radius:50%;
+      background:linear-gradient(90deg,var(--accent1),var(--accent2));
+      color:white;font-size:18px;font-weight:700;
+      display:flex;align-items:center;justify-content:center;
+      margin-bottom:12px;
+    }
+    .step-title{font-size:18px;font-weight:700;color:#3b2157;margin-bottom:8px;}
+    .step-text{font-size:14px;color:#6d5c97;line-height:1.4;}
+
+    .bottom-strip{margin-top:34px;display:flex;flex-direction:column;align-items:center;color:#5b4b7a;font-weight:600;}
+    .tagline{font-style:italic;font-weight:400;color:#7e6ab2;margin-bottom:6px;font-size:14px;}
+
+    .footer-links{
+      display:flex;gap:18px;flex-wrap:wrap;
+    }
+    .footer-links a{
+      text-decoration:none;
+      color:#6b5da5;
+      font-weight:500;
+      transition:.2s;
+    }
+    .footer-links a:hover{
+      color:var(--accent1);
+      text-decoration:underline;
+    }
+
+    footer{
+      padding:14px 0 10px;text-align:center;
+      color:#746496;font-size:13px;margin-top:auto;
+    }
+
+    @media(max-width:520px){
+      .headline{font-size:30px;}
+      header{padding:12px 16px;}
+      nav{display:none;}
+    }
+  </style>
+</head>
+<body>
+
+<div class="page">
+
+  <header>
+    <a class="logo" href="home.html">
+      <div class="mark">AI</div>
+      <div class="text">
+        <div class="title">AI STUDY</div>
+        <div class="sub">COMPANION</div>
+      </div>
+    </a>
+
+    <nav>
+      <a href="home.html">Home</a>
+      <a class="current-page" href="explanation.html">Explanation</a>
+      <a href="conclusion.html">Conclusion</a>
+      <a class="btn-login" href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1 class="headline">How It Helps</h1>
+    <p class="subhead">Your AI understands your needs — from solving doubts to creating smart study strategies. Here’s how learning becomes easier with us:</p>
+  </section>
+
+  <section class="container">
+    <div class="step"><div class="num">1</div><div class="step-title">Ask Anything</div><div class="step-text">Type a question, upload a topic, or send a picture — get instant explanations in simple language.</div></div>
+    <div class="step"><div class="num">2</div><div class="step-title">Learn Step-By-Step</div><div class="step-text">Complex concepts broken down visually and logically so that you truly understand them.</div></div>
+    <div class="step"><div class="num">3</div><div class="step-title">Practice Smartly</div><div class="step-text">Topic-wise quizzes, revision flashcards & performance tracking to improve weak spots fast.</div></div>
+    <div class="step"><div class="num">4</div><div class="step-title">Grow Consistently</div><div class="step-text">Daily goals, summaries & study plans that evolve with you — learning becomes a habit.</div></div>
+  </section>
+
+  <div class="bottom-strip">
+    <div class="tagline">“Think Unlimited”</div>
+    <div class="footer-links">
+      <a href="home.html">Home</a>
+      •
+      <a href="explanation.html">Explanation</a>
+      •
+      <a href="conclusion.html">Conclusion</a>
+      •
+      <a href="login.html">Login</a>
+    </div>
+  </div>
+
+  <footer>
+    © <span id="year"></span> AI Study Companion — Student-first
+  </footer>
+
+</div>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
